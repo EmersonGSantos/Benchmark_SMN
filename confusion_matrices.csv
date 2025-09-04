@@ -1,0 +1,4 @@
+Model,TN,FP,FN,TP
+Random Forest,11,0,0,439
+Isolation Forest,0,11,398,41
+Ensemble,0,11,0,439
